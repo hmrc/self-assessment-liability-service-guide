@@ -105,19 +105,10 @@ You can link this API with other HMRC APIs, for example, to support making a pay
 
 Refer to the main [View Self Assessment Account API documentation][SA_ACCOUNT_API] for endpoints, example requests, and schema definitions.
 
-## Fraud prevention headers
-
-You must include fraud prevention headers in all API requests. This is required before we can approve your application and issue production credentials.
-
-HMRC will assess the fraud prevention headers submitted by your application and must be satisfied that they meet accuracy and compliance standards.
-
-You can use the [Test Fraud Prevention Headers API](/api-documentation/docs/api/service/txm-fph-validator-api) to check whether the headers submitted by your application meet the latest requirements.
-
-Refer to the full [Fraud Prevention Headers specification](/guides/fraud-prevention) for guidance on how to construct and implement these headers correctly.
-
 ## Changelog
 
 ### Version 1.0 – 12 August 2025
+- Removed fraud prevention header guidance.
 - Added user journey diagram to main page.
 - Added *Test the API* page.
 - Updated error scenarios to include **404** cases.
